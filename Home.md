@@ -173,6 +173,7 @@ Step 1: ### ➕🐍 Add a New Code Cell
 
 2️⃣ Copy and paste this code:
 
+[ChatGPT prompt for code](https://chatgpt.com/c/67e740fd-fdcc-800b-b94d-9355bdbd3403)
 
  Import Matplotlib for plotting  
 import matplotlib.pyplot as plt  
@@ -183,9 +184,14 @@ plt.title("Model Loss")
 plt.xlabel("Epochs")  
 plt.ylabel("Loss")  
 plt.show()  
+
+[ChatGPT explanation for code](https://chatgpt.com/c/67e740fd-fdcc-800b-b94d-9355bdbd3403)
+
 3️⃣ Click Run (▶) and check the output.
 
 ✅ A graph should show the loss dropping over time 🎉
+ 
+![https://private-user-images.githubusercontent.com/180484499/420546676-cb39433e-788d-44e3-bfa7-a5b6af02a496.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDMyMDQ3OTcsIm5iZiI6MTc0MzIwNDQ5NywicGF0aCI6Ii8xODA0ODQ0OTkvNDIwNTQ2Njc2LWNiMzk0MzNlLTc4OGQtNDRlMy1iZmE3LWE1YjZhZjAyYTQ5Ni5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwMzI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDMyOFQyMzI4MTdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xOWMxNWQzZDI2YzQ3MGE2YmFhNjJjMDM2NDExMTQ5NzEwNTgwMTZjMzgyZjgwMzgyZDQ2MDViOTk5ZDE0ODc5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.KJOAo1A6HXS6rhaHHRATd0EwHDsuzcbKeIIPjx26VFg](https://private-user-images.githubusercontent.com/180484499/420546676-cb39433e-788d-44e3-bfa7-a5b6af02a496.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NDMyMDQ3OTcsIm5iZiI6MTc0MzIwNDQ5NywicGF0aCI6Ii8xODA0ODQ0OTkvNDIwNTQ2Njc2LWNiMzk0MzNlLTc4OGQtNDRlMy1iZmE3LWE1YjZhZjAyYTQ5Ni5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUwMzI4JTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MDMyOFQyMzI4MTdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT0xOWMxNWQzZDI2YzQ3MGE2YmFhNjJjMDM2NDExMTQ5NzEwNTgwMTZjMzgyZjgwMzgyZDQ2MDViOTk5ZDE0ODc5JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.KJOAo1A6HXS6rhaHHRATd0EwHDsuzcbKeIIPjx26VFg)
 
 ## 📊 Plotting Accuracy
 
@@ -195,22 +201,23 @@ Step 2: ### ➕🐍 Add a New Code Cell
 
 5️⃣ Copy and paste this code:
 
-python
 
-Collapse
+[ChatGPT prompt for code](https://chatgpt.com/c/67e7416b-b534-800b-acce-a2985c8048a8)
 
-Wrap
-
-Copy
-# Plot training accuracy  
+ Plot training accuracy  
 plt.plot(history.history['accuracy'])  
 plt.title("Model Accuracy")  
 plt.xlabel("Epochs")  
 plt.ylabel("Accuracy")  
 plt.show()  
+
+[ChatGPT explanation for code](https://chatgpt.com/c/67e7416b-b534-800b-acce-a2985c8048a8)
+
 6️⃣ Click Run (▶) and check the output.
 
 ✅ A graph should show accuracy rising as the model learns 🎉
+
+![https://files.oaiusercontent.com/file-S1g8hRwHgVQGTD7Bd5RNA4?se=2025-03-29T00%3A55%3A37Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3Dcbdaf7d7-88c9-4e97-8260-7dc1b982a89a&sig=7%2B/zuUQmeXL7F5UgTmNxIEJ1mQ41FWQ0u62nvT0pmLE%3D](https://files.oaiusercontent.com/file-S1g8hRwHgVQGTD7Bd5RNA4?se=2025-03-29T00%3A55%3A37Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3Dcbdaf7d7-88c9-4e97-8260-7dc1b982a89a&sig=7%2B/zuUQmeXL7F5UgTmNxIEJ1mQ41FWQ0u62nvT0pmLE%3D)
 
 ## 🎯 9. Wrap-Up & Next Steps
 
@@ -230,9 +237,9 @@ plt.show()
 
 [Google Colab Guide](https://colab.research.google.com/)
 
-[Python Introduction (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)](https://www.w3schools.com/python/python_intro.asp)
+[Python Introduction](https://www.w3schools.com/python/python_intro.asp) (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)
 
-IBM Deep Learning
+[IBM Deep Learning](https://www.ibm.com/think/topics/deep-learning)
 
 🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀
 ***
