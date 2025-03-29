@@ -62,7 +62,7 @@ Libraries let us focus on building AI instead of coding everything from scratch!
 
 2️⃣ Copy and paste this code:
 
-[ChatGPT prompt for code](https://chatgpt.com/c/67e73fde-cac0-800b-b58b-5b8d9cc08407)
+[ChatGPT prompt to generate for code](https://chatgpt.com/c/67e73fde-cac0-800b-b58b-5b8d9cc08407)
 
  Import TensorFlow and Keras for neural networks  
 import tensorflow as tf  
@@ -96,7 +96,7 @@ df.head()
 
 2️⃣ Copy and paste this code:
 
-[ChatGPT prompt for code](https://chatgpt.com/c/67e74012-19f4-800b-82d0-cb02f2541ba2)
+[ChatGPT prompt to generate for code](https://chatgpt.com/c/67e74012-19f4-800b-82d0-cb02f2541ba2)
 
  Split data into training and testing sets  
 from sklearn.model_selection import train_test_split  
@@ -123,7 +123,7 @@ print("Training data shape:", X_train.shape)
 
 2️⃣ Copy and paste this code:
 
-[ChatGPT prompt for code](https://chatgpt.com/c/67e74042-07a4-800b-8029-28f615b70ef5)
+[ChatGPT prompt to generate for code](https://chatgpt.com/c/67e74042-07a4-800b-8029-28f615b70ef5)
 
  Build a simple DNN model  
 model = keras.Sequential([  
@@ -152,7 +152,7 @@ model.summary()
 
 2️⃣ Copy and paste this code:
 
-[ChatGPT prompt for code](https://chatgpt.com/c/67e74092-a0c0-800b-89f9-e97792f043d6)
+[ChatGPT prompt to generate for code](https://chatgpt.com/c/67e74092-a0c0-800b-89f9-e97792f043d6)
 
  Train the model  
 history = model.fit(X_train, y_train, epochs=50, validation_data=(X_test, y_test), verbose=1)  
@@ -173,7 +173,7 @@ Step 1: ➕🐍 Add a New Code Cell
 
 2️⃣ Copy and paste this code:
 
-[ChatGPT prompt for code](https://chatgpt.com/c/67e740fd-fdcc-800b-b94d-9355bdbd3403)
+[ChatGPT prompt to generate for code](https://chatgpt.com/c/67e740fd-fdcc-800b-b94d-9355bdbd3403)
 
  Import Matplotlib for plotting  
 import matplotlib.pyplot as plt  
@@ -202,7 +202,7 @@ Step 2: ➕🐍 Add a New Code Cell
 5️⃣ Copy and paste this code:
 
 
-[ChatGPT prompt for code](https://chatgpt.com/c/67e7416b-b534-800b-acce-a2985c8048a8)
+[ChatGPT prompt to generate for code](https://chatgpt.com/c/67e7416b-b534-800b-acce-a2985c8048a8)
 
  Plot training accuracy  
 plt.plot(history.history['accuracy'])  
