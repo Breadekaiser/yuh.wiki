@@ -62,6 +62,8 @@ Libraries let us focus on building AI instead of coding everything from scratch!
 
 2️⃣ Copy and paste this code:
 
+[ChatGPT prompt for code](https://chatgpt.com/c/67e73fde-cac0-800b-b58b-5b8d9cc08407)
+
  Import TensorFlow and Keras for neural networks  
 import tensorflow as tf  
 from tensorflow import keras  
@@ -78,6 +80,7 @@ y = data.target  # Labels (species)
 df = pd.DataFrame(X, columns=data.feature_names)  
 df.head()
 
+[ChatGPT explanation for code](https://chatgpt.com/c/67e73fde-cac0-800b-b58b-5b8d9cc08407)
   
 3️⃣ Click Run (▶) and check the output!
 
@@ -93,6 +96,8 @@ df.head()
 
 2️⃣ Copy and paste this code:
 
+[ChatGPT prompt for code](https://chatgpt.com/c/67e74012-19f4-800b-82d0-cb02f2541ba2)
+
  Split data into training and testing sets  
 from sklearn.model_selection import train_test_split  
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)  
@@ -103,6 +108,9 @@ X_test = X_test / X_test.max()
 
  Show the shape of the training data  
 print("Training data shape:", X_train.shape)  
+
+[ChatGPT explanation for code](https://chatgpt.com/c/67e74012-19f4-800b-82d0-cb02f2541ba2)
+
 3️⃣ Click Run (▶) and check the output.
 
 ✅ The data is now split and scaled, ready for the neural network 🎉
@@ -114,6 +122,8 @@ print("Training data shape:", X_train.shape)
 1️⃣ Click + Code to add another code cell.
 
 2️⃣ Copy and paste this code:
+
+[ChatGPT prompt for code](https://chatgpt.com/c/67e74042-07a4-800b-8029-28f615b70ef5)
 
  Build a simple DNN model  
 model = keras.Sequential([  
@@ -127,6 +137,9 @@ model.compile(optimizer='adam', loss='sparse_categorical_crossentropy', metrics=
 
  Show the model summary  
 model.summary()  
+
+[ChatGPT explantion for code](https://chatgpt.com/c/67e74042-07a4-800b-8029-28f615b70ef5)
+
 3️⃣ Click Run (▶) to check the output.
 
 ✅ You’ll see the structure of your neural network 🎉
@@ -139,9 +152,13 @@ model.summary()
 
 2️⃣ Copy and paste this code:
 
+[ChatGPT prompt for code](https://chatgpt.com/c/67e74092-a0c0-800b-89f9-e97792f043d6)
 
-# Train the model  
+ Train the model  
 history = model.fit(X_train, y_train, epochs=50, validation_data=(X_test, y_test), verbose=1)  
+
+[ChatGPT explanation for code](https://chatgpt.com/c/67e74092-a0c0-800b-89f9-e97792f043d6)
+
 3️⃣ Click Run (▶) to check the output.
 
 ✅ Watch the model learn as accuracy improves and loss decreases 🎉
