@@ -217,7 +217,7 @@ plt.show()
 
 ✅ A graph should show accuracy rising as the model learns 🎉
 
-![https://files.oaiusercontent.com/file-S1g8hRwHgVQGTD7Bd5RNA4?se=2025-03-29T00%3A55%3A37Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3Dcbdaf7d7-88c9-4e97-8260-7dc1b982a89a&sig=7%2B/zuUQmeXL7F5UgTmNxIEJ1mQ41FWQ0u62nvT0pmLE%3D](https://files.oaiusercontent.com/file-S1g8hRwHgVQGTD7Bd5RNA4?se=2025-03-29T00%3A55%3A37Z&sp=r&sv=2024-08-04&sr=b&rscc=max-age%3D299%2C%20immutable%2C%20private&rscd=attachment%3B%20filename%3Dcbdaf7d7-88c9-4e97-8260-7dc1b982a89a&sig=7%2B/zuUQmeXL7F5UgTmNxIEJ1mQ41FWQ0u62nvT0pmLE%3D)
+
 
 ## 🎯 9. Wrap-Up & Next Steps
 
