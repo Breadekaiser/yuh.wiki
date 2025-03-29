@@ -1,10 +1,10 @@
-🚀✨ PC: Deep Neural Network (DNN) ✨🚀
+# 🚀✨ PC: Deep Neural Network (DNN) ✨🚀
 
-🎯 Goal
+## 🎯 Goal
 
 📊 Learn how to build, train, and visualize a Deep Neural Network (DNN) using Python tools like TensorFlow and Keras. No prior experience needed—just bring your curiosity and creativity! 🚀
-
-📌 What You Will Learn 🧠💡
+***
+## 📌 What You Will Learn 🧠💡
 
 ✅ What neural networks are and why they matter 🧠
 
@@ -15,10 +15,10 @@
 ✅ Training and improving the model 🔄
 
 ✅ Creating charts to see progress 📈
+***
+## 📚 1. Understanding Neural Networks 🤔
 
-📚 1. Understanding Neural Networks 🤔
-
-What is a Neural Network? 🧠
+ ### What is a Neural Network? 🧠
 
 A neural network is a system inspired by the human brain that AI uses to learn from data. It’s made of layers of "neurons" (nodes) that process information and make predictions. Examples include:
 
@@ -29,8 +29,8 @@ A neural network is a system inspired by the human brain that AI uses to learn f
 📊 Predictions (e.g., weather forecasts)
 
 💡 Think: Where do you see neural networks in everyday life? 🤔💭
-
-📚 2. What Are Libraries? 🛠️
+*** 
+## 📚 2. What Are Libraries? 🛠️
 
 A library is pre-written code that makes programming faster and easier. For this workshop, we’ll use:
 
@@ -43,37 +43,30 @@ A library is pre-written code that makes programming faster and easier. For this
 Libraries let us focus on building AI instead of coding everything from scratch!
 
 💡 Think: How can these tools help us create smart systems? 🤔
+*** 
+## 🔍 3. Hands-on: Exploring a Real Dataset
 
-🔍 3. Hands-on: Exploring a Real Dataset
-
-Open Google Colab
+### [Open Google Colab]( https://colab.research.google.com/)
 
 1️⃣ Open your browser and go to Google Colab.
 
 2️⃣ Click + New notebook.
 
 ✅ If all goes well, you’ll see a fresh Colab notebook ready to use!
+*** 
+## 💾 4. Loading the Dataset
 
-💾 4. Loading the Dataset
-
-➕🐍 Add a New Code Cell
+### ➕🐍 Add a New Code Cell
 
 1️⃣ Click + Code in the top left to add a new code cell.
 
 2️⃣ Copy and paste this code:
 
-python
-
-Collapse
-
-Wrap
-
-Copy
-# Import TensorFlow and Keras for neural networks  
+ Import TensorFlow and Keras for neural networks  
 import tensorflow as tf  
 from tensorflow import keras  
 
-# Load a sample dataset (Iris flowers)  
+ Load a sample dataset (Iris flowers)  
 iris = tf.keras.datasets.iris  # Note: Iris isn’t a built-in Keras dataset; we'll simulate it  
 import pandas as pd  
 from sklearn.datasets import load_iris  
@@ -81,117 +74,93 @@ data = load_iris()
 X = data.data  # Features (measurements)  
 y = data.target  # Labels (species)  
 
-# Show the first few rows  
+ Show the first few rows  
 df = pd.DataFrame(X, columns=data.feature_names)  
-df.head()  
+df.head()
+
+  
 3️⃣ Click Run (▶) and check the output!
 
 ✅ A table with flower measurements should appear 🎉
 
 🎯 Challenge: Add a print statement like print("Data loaded!") to confirm it worked.
+*** 
+## 🧹 5. Preparing the Data
 
-🧹 5. Preparing the Data
-
-➕🐍 Add a New Code Cell
+### ➕🐍 Add a New Code Cell
 
 1️⃣ Click + Code to add another code cell.
 
 2️⃣ Copy and paste this code:
 
-python
-
-Collapse
-
-Wrap
-
-Copy
-# Split data into training and testing sets  
+ Split data into training and testing sets  
 from sklearn.model_selection import train_test_split  
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)  
 
-# Normalize the data (scale values between 0 and 1)  
+ Normalize the data (scale values between 0 and 1)  
 X_train = X_train / X_train.max()  
 X_test = X_test / X_test.max()  
 
-# Show the shape of the training data  
+ Show the shape of the training data  
 print("Training data shape:", X_train.shape)  
 3️⃣ Click Run (▶) and check the output.
 
 ✅ The data is now split and scaled, ready for the neural network 🎉
 
-🏗️ 6. Building the DNN
+## 🏗️ 6. Building the DNN
 
-➕🐍 Add a New Code Cell
+### ➕🐍 Add a New Code Cell
 
 1️⃣ Click + Code to add another code cell.
 
 2️⃣ Copy and paste this code:
 
-python
-
-Collapse
-
-Wrap
-
-Copy
-# Build a simple DNN model  
+ Build a simple DNN model  
 model = keras.Sequential([  
     keras.layers.Dense(10, activation='relu', input_shape=(4,)),  # Hidden layer 1  
     keras.layers.Dense(10, activation='relu'),                   # Hidden layer 2  
     keras.layers.Dense(3, activation='softmax')                  # Output layer (3 species)  
 ])  
 
-# Set up the model for training  
+ Set up the model for training  
 model.compile(optimizer='adam', loss='sparse_categorical_crossentropy', metrics=['accuracy'])  
 
-# Show the model summary  
+ Show the model summary  
 model.summary()  
 3️⃣ Click Run (▶) to check the output.
 
 ✅ You’ll see the structure of your neural network 🎉
 
-🔄 7. Training the Model
+## 🔄 7. Training the Model
 
-➕🐍 Add a New Code Cell
+### ➕🐍 Add a New Code Cell
 
 1️⃣ Click + Code to add another code cell.
 
 2️⃣ Copy and paste this code:
 
-python
 
-Collapse
-
-Wrap
-
-Copy
 # Train the model  
 history = model.fit(X_train, y_train, epochs=50, validation_data=(X_test, y_test), verbose=1)  
 3️⃣ Click Run (▶) to check the output.
 
 ✅ Watch the model learn as accuracy improves and loss decreases 🎉
 
-🎨 8. Visualizing Progress
+## 🎨 8. Visualizing Progress
 
-📊 Plotting Loss Over Time
+### 📊 Plotting Loss Over Time
 
-Step 1: ➕🐍 Add a New Code Cell
+Step 1: ### ➕🐍 Add a New Code Cell
 
 1️⃣ Click + Code to add another code cell.
 
 2️⃣ Copy and paste this code:
 
-python
 
-Collapse
-
-Wrap
-
-Copy
-# Import Matplotlib for plotting  
+ Import Matplotlib for plotting  
 import matplotlib.pyplot as plt  
 
-# Plot training loss  
+ Plot training loss  
 plt.plot(history.history['loss'])  
 plt.title("Model Loss")  
 plt.xlabel("Epochs")  
@@ -201,9 +170,9 @@ plt.show()
 
 ✅ A graph should show the loss dropping over time 🎉
 
-📊 Plotting Accuracy
+## 📊 Plotting Accuracy
 
-Step 2: ➕🐍 Add a New Code Cell
+Step 2: ### ➕🐍 Add a New Code Cell
 
 4️⃣ Click + Code to add another code cell.
 
@@ -226,7 +195,7 @@ plt.show()
 
 ✅ A graph should show accuracy rising as the model learns 🎉
 
-🎯 9. Wrap-Up & Next Steps
+## 🎯 9. Wrap-Up & Next Steps
 
 🎉 Congratulations! You learned how to:
 
@@ -240,18 +209,21 @@ plt.show()
 
 🚀 Next Workshop: 💬 Introduction to LLMs
 
-🔗 Additional AI Resources 📚
+### 🔗 Additional AI Resources 📚
 
-Google Colab Guide
-Python Introduction (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)
-Google Machine Learning Crash Course - Neural Networks
+[Google Colab Guide](https://colab.research.google.com/)
+
+[Python Introduction (Use only the two green buttons “Previous” and “Next” to navigate the tutorial and avoid ads.)](https://www.w3schools.com/python/python_intro.asp)
+
 IBM Deep Learning
-🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀
 
-📝 Workshop Feedback Survey
+🎉 You did it! Keep exploring AI, and see you at the next workshop! 🚀
+***
+### 📝 Workshop Feedback Survey
 
 Thanks for completing this workshop! 🎆
 
 We’d love to hear what you think so we can make future workshops even better. 💡
 
-📌 Survey link
+[📌 Survey link](https://docs.google.com/forms/d/e/1FAIpQLSfqnVP2EwGiwS1RLEvOUH8po0QTlQngSONuWELZ6d-YV5ulyg/viewform)
+***
