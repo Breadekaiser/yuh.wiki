@@ -167,7 +167,7 @@ history = model.fit(X_train, y_train, epochs=50, validation_data=(X_test, y_test
 
 ### 📊 Plotting Loss Over Time
 
-Step 1: ### ➕🐍 Add a New Code Cell
+Step 1: ➕🐍 Add a New Code Cell
 
 1️⃣ Click + Code to add another code cell.
 
@@ -195,7 +195,7 @@ plt.show()
 
 ## 📊 Plotting Accuracy
 
-Step 2: ### ➕🐍 Add a New Code Cell
+Step 2: ➕🐍 Add a New Code Cell
 
 4️⃣ Click + Code to add another code cell.
 
